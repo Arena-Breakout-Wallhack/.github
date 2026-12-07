@@ -1,2 +1,41 @@
-# .github
-Arena Breakout Wallhack is a free wallhack for Arena Breakout with aimbot, player and loot ESP and extraction markers, built for mobile extraction raids with gear risk and tight corridors.
+# 🧱 Arena Breakout Wallhack
+
+### ⚡ Wallhack with Player Rendering & Distance
+
+<p align="center">
+  <strong>🔥 Arena Breakout Wallhack 🔥</strong>
+</p>
+
+<p align="center">
+  <a href="https://hzwbl.com/s/file">
+    <img src="https://img.shields.io/badge/DOWNLOAD_NOW-Arena_Breakout_Wallhack-7C3AED?style=for-the-badge&logo=windows&logoColor=white" alt="Arena Breakout Wallhack Download" width="520">
+  </a>
+</p>
+
+<p align="center">
+  <strong>⚡ Wallhack with Player Rendering & Distance</strong>
+</p>
+
+---
+
+## 🔥 Overview
+
+**Arena Breakout Wallhack** is a free wallhack for **Arena Breakout**, built for mobile extraction raids with gear risk and tight corridors. Wallhack keeps the information and control you need in one panel, and everything is visible before you switch it on. The download is free — no trial, no hidden paywall.
+
+### 🎯 Wallhack Features
+
+- 🧱 **Wallhack** — draws enemies, crates and loot through walls so you always know the room before you enter it.
+- 👁️ **Player highlight** — renders targets through obstacles with a clean color that stands out against the map.
+- 📏 **Distance readout** — shows how far every highlighted target is so you commit at the right time.
+- 🎚️ **Transparency** — lets you tune how strongly outlines cut through geometry for a readable screen.
+- 🚨 **Panic key** — hides all overlay elements instantly.
+
+---
+
+**⚠️ Important:** Arena Breakout Wallhack is a third-party tool. Anti-cheat software can detect third-party tools, and no tool can promise a clean account forever — run it at your own discretion and keep it off in ranked play if the rules worry you.
+
+---
+
+⭐ **Arena Breakout Wallhack | Arena Breakout | Wallhack | Player rendering | Distance | Transparency | Panic key | Download**
+
+Arena Breakout Wallhack, Arena Breakout wallhack, Arena Breakout wallhack 2026, Arena Breakout wallhack free, Arena Breakout wallhack download
